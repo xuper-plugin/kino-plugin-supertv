@@ -14,7 +14,7 @@ import { hostsInPluginOrder, nextHosts, accountOk } from "./hosts-lib.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const MANIFEST = join(root, "kino-plugin.json");
 const STATE = join(root, "hosts-state.json");
-const BOOTSTRAP = "http://vegetatvv2.duckdns.org/bootstrap.php";
+const BOOTSTRAP = "http://vegetatvoficial.duckdns.org/bootstrap.php";
 const UA = "Mozilla/5.0 (compatible; VegetaTVCache/2.0)";
 const argv = process.argv.slice(2);
 const opt = (name) => { const i = argv.indexOf(name); return i >= 0 ? argv[i + 1] : null; };

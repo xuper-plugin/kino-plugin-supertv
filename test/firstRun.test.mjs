@@ -20,7 +20,7 @@ test.afterEach(() => { Date.now = realNow; });
 const cats = [{ category_id: "2956", category_name: "ES ▎DAZN" }, { category_id: "3100", category_name: "MUNDIAL 2026" }];
 const BOOT_MS = 500;
 const FEED_MS = 300;
-const PANEL = (u) => u.hostname !== "vegetatvv2.duckdns.org" && u.hostname !== "raw.githubusercontent.com";
+const PANEL = (u) => u.hostname !== "vegetatvoficial.duckdns.org" && u.hostname !== "raw.githubusercontent.com";
 
 // [accounts]: name -> { url, flag, b } in the service's order. How an account's live categories answer, [b]: a number (a
 // good list after that many ms; over the request's timeoutMs it times out instead), { dead: ms } (auth 0), "hang" (until its
@@ -53,7 +53,7 @@ function world({ accounts, storage, noFeed = false, feeds = null, meta = FEED_MS
   const k = installKino({ storage, routes: [(url, init) => {
     const u = new URL(url);
     const lim = (init && init.timeoutMs) || 15000;
-    if (u.hostname === "vegetatvv2.duckdns.org") { log.push({ n: "boot", at: net.now() }); return track(u, net.request(BOOT_MS).then(() => res(200, { ok: true, servers_text: listText }))); }
+    if (u.hostname === "vegetatvoficial.duckdns.org") { log.push({ n: "boot", at: net.now() }); return track(u, net.request(BOOT_MS).then(() => res(200, { ok: true, servers_text: listText }))); }
     if (u.hostname === "raw.githubusercontent.com" && u.pathname.endsWith("/data/data-meta.json")) {
       log.push({ n: "meta", at: net.now(), timeoutMs: init && init.timeoutMs });
       if (meta === "hang") return track(u, net.request(lim).then(() => kinoError("timeout", "timed out")));

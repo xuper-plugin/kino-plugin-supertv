@@ -18,7 +18,7 @@ const { kino, resetBudget } = createKino(checked.manifest, {
   storageFile: join(tmp, "s.json"), cookiesFile: join(tmp, "c.json"), secretsFile: join(tmp, "x.json"), config: {}, env: process.env,
 });
 
-const BOOTSTRAP = "http://vegetatvv2.duckdns.org/bootstrap.php";
+const BOOTSTRAP = "http://vegetatvoficial.duckdns.org/bootstrap.php";
 const headers = (code) => ({ "X-Vegeta-Version-Code": String(code), "X-Vegeta-Servers-Direct": "1", "Cache-Control": "no-cache, no-store", Pragma: "no-cache" });
 
 async function serverList() {

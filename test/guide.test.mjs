@@ -35,7 +35,7 @@ function world({ epg = 300, chosen = false, listAge = 0, boot = 2000, title = nu
     const e = { host: u.hostname, action, at: net.now(), timeoutMs: init && init.timeoutMs };
     log.push(e);
     const lim = (init && init.timeoutMs) || 15000;
-    if (u.hostname === "vegetatvv2.duckdns.org") {
+    if (u.hostname === "vegetatvoficial.duckdns.org") {
       const servers_text = [A, B].map((s) => `${s.url}/get.php?username=${s.username}&password=${s.password} [${s.name}]`).join("\n");
       return track(net.request(Math.min(boot, lim)).then(() => { e.end = net.now(); return boot > lim ? kinoError("timeout", "timed out") : res(200, { ok: true, servers_text }); }));
     }
@@ -147,7 +147,7 @@ test("a server list 7 h old: the guide renews nothing (the next api() call does)
     const t0 = w.net.now();
     const out = await w.net.run(cat.guide({ channelIds: ids, from: 0, to: Infinity }));
     await w.drain();
-    assert.equal(w.log.filter((e) => e.host === "vegetatvv2.duckdns.org").length, boots, `${listAge / H} h: bootstrap requests`);
+    assert.equal(w.log.filter((e) => e.host === "vegetatvoficial.duckdns.org").length, boots, `${listAge / H} h: bootstrap requests`);
     assert.equal(new Set(out.map((p) => p.channelId)).size, answered, `${listAge / H} h: channels with a programme (2 s of bootstrap leave 1.5 s)`);
     assert.equal(w.net.now() - t0, took, `${listAge / H} h: Kino holds the call`);
   }

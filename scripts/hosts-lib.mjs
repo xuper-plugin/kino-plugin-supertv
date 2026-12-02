@@ -5,7 +5,7 @@
 // adds as few as it can: only a host that answered and that the plugin uses.
 // Kept identical in kino-plugin-supertv and kino-plugin-ultrahd.
 
-export const CORE = "vegetatvv2.duckdns.org";
+export const CORE = "vegetatvoficial.duckdns.org";
 export const MIN_GOOD = 3;     // fewer answers: something is wrong with the service or with this run; change nothing
 export const MAX_HOSTS = 50;   // the manifest has a 16 KB cap
 export const MAX_SERVERS = 30; // the plugin keeps the first 30 accounts of the list (catalog.js MAX_SERVERS)

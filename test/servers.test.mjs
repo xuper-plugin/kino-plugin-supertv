@@ -30,7 +30,7 @@ function world({ names = NAMES, probe = {}, storage = {}, lang } = {}) {
   const added = { cats: [], streams: {} }; // categories panel A lists on top of the fixture's (addCategory)
   const routes = [(url) => {
     const u = new URL(url);
-    if (u.hostname === "vegetatvv2.duckdns.org") { log.push({ n: "boot" }); return res(200, { ok: true, servers_text: text(list) }); }
+    if (u.hostname === "vegetatvoficial.duckdns.org") { log.push({ n: "boot" }); return res(200, { ok: true, servers_text: text(list) }); }
     const n = NAMES.find((x) => new URL(SRV[x].url).hostname === u.hostname);
     if (!n) return undefined;
     if (u.pathname.startsWith("/live/")) {
@@ -286,7 +286,7 @@ test("the health check ends within a screen call with hanging servers and a stal
   const boot = [];
   const routes = [(url, init) => {
     const u = new URL(url);
-    if (u.hostname === "vegetatvv2.duckdns.org") { boot.push(init && init.timeoutMs); return net.request(800).then(() => res(200, { ok: true, servers_text: listText })); }
+    if (u.hostname === "vegetatvoficial.duckdns.org") { boot.push(init && init.timeoutMs); return net.request(800).then(() => res(200, { ok: true, servers_text: listText })); }
     if (hanging.has(u.hostname)) return net.request((init && init.timeoutMs) || 15000).then(() => kinoError("timeout", "timed out"));
     return net.request(1200).then(() => res(200, catsOf("A")));
   }];
@@ -332,7 +332,7 @@ test("live search: one mixed list, found by what the person sees, and Kino's loo
   const streams = { 2956: streamsOf("A", 2956), 3200: [{ stream_id: 900001, name: "4K ▎DAZN 1" }], 3300: [{ stream_id: 900003, name: "PT ▎DAZN 1 HD" }] };
   const k = installKino({ routes: [(url) => {
     const u = new URL(url);
-    if (u.hostname === "vegetatvv2.duckdns.org") return res(200, { ok: true, servers_text: `${one.url}/get.php?username=u&password=p [🇪🇸]` });
+    if (u.hostname === "vegetatvoficial.duckdns.org") return res(200, { ok: true, servers_text: `${one.url}/get.php?username=u&password=p [🇪🇸]` });
     if (u.hostname !== "s1.example") return undefined;
     const action = param(url, "action");
     if (action === "get_live_categories") return res(200, cats.map(([category_id, category_name]) => ({ category_id, category_name })));

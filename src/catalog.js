@@ -12,8 +12,8 @@ import { channelTitles, cleanChannelTitle, categoryKey, normName, decodeEntities
 
 export { keyOf };
 
-const BOOTSTRAP_URL = "http://vegetatvv2.duckdns.org/bootstrap.php";
-const VEGETA_VERSION_CODE = "21"; // versionCode de la app (VegetaTV 11.1): el bootstrap rechaza menos de 21 con 426
+const BOOTSTRAP_URL = "http://vegetatvoficial.duckdns.org/bootstrap.php";
+const VEGETA_VERSION_CODE = "28"; // versionCode de la app (VegetaTV 11.8): el bootstrap rechaza menos de 28 con 426
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 horas
 const SRVS_V = 2; // versión de la caché de servidores: subir para invalidar listas viejas (p. ej. sin el país del servidor)
 
