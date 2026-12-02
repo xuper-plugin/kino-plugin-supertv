@@ -509,7 +509,7 @@ var say = (key, lang, vars) => {
 };
 
 // src/version.js
-var PLUGIN_VERSION = "0.4.2";
+var PLUGIN_VERSION = "0.4.3";
 
 // src/panels.js
 var PANELS_KEY = "panels:v1";
@@ -1711,8 +1711,8 @@ function cleanRails(rails, lang) {
 }
 
 // src/catalog.js
-var BOOTSTRAP_URL = "http://vegetatvv2.duckdns.org/bootstrap.php";
-var VEGETA_VERSION_CODE = "21";
+var BOOTSTRAP_URL = "http://vegetatvoficial.duckdns.org/bootstrap.php";
+var VEGETA_VERSION_CODE = "28";
 var CACHE_TTL_MS = 6 * 60 * 60 * 1e3;
 var SRVS_V = 2;
 var PROBE = "get_live_categories";

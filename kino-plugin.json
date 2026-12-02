@@ -1,7 +1,7 @@
 {
   "id": "super-tv",
   "name": "SuperTV",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "apiVersion": 13,
   "entry": "plugin.js",
   "description": "Canales de TV en vivo.",
@@ -468,6 +468,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "344e75b30e6836f61d7ffb1286dc467def3df0baa1af51c58e410ea142fb3fc92d9884618213ae8cc5727f3689f3ffad4823ba710f8de1bd91bb99356583c301"
+    "value": "cdbab3cf4404cf7fe66c874a90ec96a1231b54706839618c2580ba92262d45f29ef9b0fc58eadfebe31b3f339bc5f440d19a34cc581362e5730a49a9039e3e05"
   }
 }
