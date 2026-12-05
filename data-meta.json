@@ -1,0 +1,50 @@
+{
+ "$comment": "Written by the Home pre-armado job of this repo. This branch is force-pushed on every run with the complete current set; it has no history. Each <path>.v2.enc.json is the compressed copy (feed v2: gzip before sealing) of <path>.enc.json.",
+ "v": 1,
+ "at": 1796446013504,
+ "maxAgeMs": 259200000,
+ "files": {
+  "home/1k7xyod.enc.json": {
+   "builtAt": 1796445994143,
+   "bytes": 188333
+  },
+  "home/1k7xyod.v2.enc.json": {
+   "builtAt": 1796445994143,
+   "bytes": 15637
+  },
+  "home/1sk3gb7.enc.json": {
+   "builtAt": 1796446012197,
+   "bytes": 52745
+  },
+  "home/1sk3gb7.v2.enc.json": {
+   "builtAt": 1796446012197,
+   "bytes": 5397
+  },
+  "home/1ykpmip.enc.json": {
+   "builtAt": 1796446000228,
+   "bytes": 206385
+  },
+  "home/1ykpmip.v2.enc.json": {
+   "builtAt": 1796446000228,
+   "bytes": 16189
+  },
+  "home/bp66uf.enc.json": {
+   "builtAt": 1796306066721,
+   "bytes": 226857,
+   "carried": true
+  },
+  "home/bp66uf.v2.enc.json": {
+   "builtAt": 1796306066721,
+   "bytes": 13505,
+   "carried": true
+  },
+  "home/wag8rx.enc.json": {
+   "builtAt": 1796445950068,
+   "bytes": 216161
+  },
+  "home/wag8rx.v2.enc.json": {
+   "builtAt": 1796445950068,
+   "bytes": 13845
+  }
+ }
+}
