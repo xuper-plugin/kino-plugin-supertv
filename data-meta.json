@@ -1,0 +1,32 @@
+{
+ "$comment": "Written by the Home pre-armado job of this repo. This branch is force-pushed on every run with the complete current set; it has no history. Each <path>.v2.enc.json is the compressed copy (feed v2: gzip before sealing) of <path>.enc.json.",
+ "v": 1,
+ "at": 1797050018869,
+ "maxAgeMs": 259200000,
+ "files": {
+  "home/1ykpmip.enc.json": {
+   "builtAt": 1797050018787,
+   "bytes": 206385
+  },
+  "home/1ykpmip.v2.enc.json": {
+   "builtAt": 1797050018787,
+   "bytes": 16189
+  },
+  "home/9os4p8.enc.json": {
+   "builtAt": 1797050007071,
+   "bytes": 223769
+  },
+  "home/9os4p8.v2.enc.json": {
+   "builtAt": 1797050007071,
+   "bytes": 21025
+  },
+  "home/itzslz.enc.json": {
+   "builtAt": 1797050014400,
+   "bytes": 76497
+  },
+  "home/itzslz.v2.enc.json": {
+   "builtAt": 1797050014400,
+   "bytes": 5241
+  }
+ }
+}
