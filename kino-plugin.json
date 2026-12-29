@@ -1,7 +1,7 @@
 {
   "id": "super-tv",
   "name": "SuperTV",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "apiVersion": 13,
   "entry": "plugin.js",
   "description": "Canales de TV en vivo.",
@@ -14,166 +14,82 @@
       "insecureHttp": true
     },
     {
-      "host": "966gaddn.com",
+      "host": "aquabonapra.com"
+    },
+    {
+      "host": "line.webtivi.nl",
       "insecureHttp": true
     },
     {
-      "host": "9paday.wtf",
+      "host": "line.onetiviprovision.de.com",
       "insecureHttp": true
     },
     {
-      "host": "alakazoo.xyz",
+      "host": "vod.cam",
       "insecureHttp": true
     },
     {
-      "host": "alexatv.world",
+      "host": "ccf.center",
       "insecureHttp": true
     },
     {
-      "host": "apex-ayoumas.com",
+      "host": "diegotv99.com",
       "insecureHttp": true
     },
     {
-      "host": "ashmedia.site",
+      "host": "ecuatvip.com",
       "insecureHttp": true
     },
     {
-      "host": "avefenixtv.com",
+      "host": "weibplus.is",
       "insecureHttp": true
     },
     {
-      "host": "brumotto00.zapto.org",
+      "host": "tossy.online",
       "insecureHttp": true
     },
     {
-      "host": "capitanhero.com"
-    },
-    {
-      "host": "doubleclicktv.live",
+      "host": "mativis.ddns.net",
       "insecureHttp": true
     },
     {
-      "host": "dreamteev.xyz",
+      "host": "ru7cqsdwg.warstarlive.com",
       "insecureHttp": true
     },
     {
-      "host": "dsaiiiilllliillsad.cdnip.online",
+      "host": "ott-pro.org",
       "insecureHttp": true
     },
     {
-      "host": "eu.kartal38.com",
+      "host": "line.lion-star25.com",
       "insecureHttp": true
     },
     {
-      "host": "fast-smart33.xyz",
+      "host": "vpn.irish-liondns.cloud",
       "insecureHttp": true
     },
     {
-      "host": "frido1.live",
+      "host": "210029.net",
       "insecureHttp": true
     },
     {
-      "host": "fv99.nesewvp.top",
+      "host": "nowiretv.ovh",
       "insecureHttp": true
     },
     {
-      "host": "goodbom.net",
+      "host": "xppro.online",
       "insecureHttp": true
     },
     {
-      "host": "hydragold.xyz",
+      "host": "amazing-prada.xyz",
       "insecureHttp": true
     },
     {
-      "host": "interstellar.salex74.xyz",
+      "host": "velocitystreams.site",
       "insecureHttp": true
     },
     {
-      "host": "krplay.eu",
-      "insecureHttp": true
-    },
-    {
-      "host": "line.krishkaz.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "line.tmpes.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "line.zee-ott.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "line.zen8kk.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "line.znn8.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "louismag.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "ltv.ddns.net",
-      "insecureHttp": true
-    },
-    {
-      "host": "lunicaoriginaleapp.giize.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "myultratv.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "neezfaopro.top",
-      "insecureHttp": true
-    },
-    {
-      "host": "nexotvplus.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "pp.tresinl.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "reborned.cc",
-      "insecureHttp": true
-    },
-    {
-      "host": "sa.xurvani.cfd",
-      "insecureHttp": true
-    },
-    {
-      "host": "toni-tv.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "topcliente.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "vca.easy747.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "vewora.com",
-      "insecureHttp": true
-    },
-    {
-      "host": "vip2.sharkhost.xyz",
-      "insecureHttp": true
-    },
-    {
-      "host": "wickediptv.live",
-      "insecureHttp": true
-    },
-    {
-      "host": "xvisnet.xyz",
+      "host": "ap20.fun",
       "insecureHttp": true
     }
   ],
@@ -468,6 +384,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "cdbab3cf4404cf7fe66c874a90ec96a1231b54706839618c2580ba92262d45f29ef9b0fc58eadfebe31b3f339bc5f440d19a34cc581362e5730a49a9039e3e05"
+    "value": "09123d031145bae2a3f32bc5475a5c100343c8495fde54ae6079a0b63144b69afdd8c1959aba7e990c6fbb132b1c6a30197fe6811434884bf8fc4773abb75302"
   }
 }

@@ -44,7 +44,8 @@ function releasedHosts() {
 
 function run(cmd, args) {
   console.log("$ " + [cmd, ...args].join(" "));
-  execFileSync(cmd, args, { cwd: root, stdio: "inherit" });
+  const win = process.platform === "win32" && cmd === "npm";
+  execFileSync(win ? "npm.cmd" : cmd, args, { cwd: root, stdio: "inherit", shell: win });
 }
 
 async function main(argv) {
