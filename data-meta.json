@@ -1,0 +1,134 @@
+{
+ "$comment": "Written by the Home pre-armado job of this repo. This branch is force-pushed on every run with the complete current set; it has no history. Each <path>.v2.enc.json is the compressed copy (feed v2: gzip before sealing) of <path>.enc.json.",
+ "v": 1,
+ "at": 1798911456924,
+ "maxAgeMs": 259200000,
+ "files": {
+  "home/18zwcer.enc.json": {
+   "builtAt": 1798911365524,
+   "bytes": 102489
+  },
+  "home/18zwcer.v2.enc.json": {
+   "builtAt": 1798911365524,
+   "bytes": 7253
+  },
+  "home/1ekpjq6.enc.json": {
+   "builtAt": 1798911374578,
+   "bytes": 124989
+  },
+  "home/1ekpjq6.v2.enc.json": {
+   "builtAt": 1798911374578,
+   "bytes": 6517
+  },
+  "home/1exrx3x.enc.json": {
+   "builtAt": 1798911251272,
+   "bytes": 275533
+  },
+  "home/1exrx3x.v2.enc.json": {
+   "builtAt": 1798911251272,
+   "bytes": 79021
+  },
+  "home/1ha212l.enc.json": {
+   "builtAt": 1798911315991,
+   "bytes": 109845
+  },
+  "home/1ha212l.v2.enc.json": {
+   "builtAt": 1798911315991,
+   "bytes": 8289
+  },
+  "home/1k2hh1d.enc.json": {
+   "builtAt": 1798911394281,
+   "bytes": 179493
+  },
+  "home/1k2hh1d.v2.enc.json": {
+   "builtAt": 1798911394281,
+   "bytes": 8617
+  },
+  "home/1lvbill.enc.json": {
+   "builtAt": 1798830296602,
+   "bytes": 177533,
+   "carried": true
+  },
+  "home/1lvbill.v2.enc.json": {
+   "builtAt": 1798830296602,
+   "bytes": 17093,
+   "carried": true
+  },
+  "home/1oklhik.enc.json": {
+   "builtAt": 1798656359078,
+   "bytes": 132885,
+   "carried": true
+  },
+  "home/1oklhik.v2.enc.json": {
+   "builtAt": 1798656359078,
+   "bytes": 11785,
+   "carried": true
+  },
+  "home/1xgdi2c.enc.json": {
+   "builtAt": 1798911447678,
+   "bytes": 206385
+  },
+  "home/1xgdi2c.v2.enc.json": {
+   "builtAt": 1798911447678,
+   "bytes": 16185
+  },
+  "home/8k7dkb.enc.json": {
+   "builtAt": 1798911443586,
+   "bytes": 194933
+  },
+  "home/8k7dkb.v2.enc.json": {
+   "builtAt": 1798911443586,
+   "bytes": 11537
+  },
+  "home/gmssn8.enc.json": {
+   "builtAt": 1798911456733,
+   "bytes": 68009
+  },
+  "home/gmssn8.v2.enc.json": {
+   "builtAt": 1798911456733,
+   "bytes": 5017
+  },
+  "home/ll6l5k.enc.json": {
+   "builtAt": 1798911270538,
+   "bytes": 211365
+  },
+  "home/ll6l5k.v2.enc.json": {
+   "builtAt": 1798911270538,
+   "bytes": 12741
+  },
+  "home/r4bugu.enc.json": {
+   "builtAt": 1798911418014,
+   "bytes": 150501
+  },
+  "home/r4bugu.v2.enc.json": {
+   "builtAt": 1798911418014,
+   "bytes": 7777
+  },
+  "home/vi5v6v.enc.json": {
+   "builtAt": 1798911286198,
+   "bytes": 200033
+  },
+  "home/vi5v6v.v2.enc.json": {
+   "builtAt": 1798911286198,
+   "bytes": 11797
+  },
+  "home/yncpn8.enc.json": {
+   "builtAt": 1798911427388,
+   "bytes": 117333
+  },
+  "home/yncpn8.v2.enc.json": {
+   "builtAt": 1798911427388,
+   "bytes": 9677
+  },
+  "home/zk2tna.enc.json": {
+   "builtAt": 1798689371633,
+   "bytes": 128277,
+   "carried": true
+  },
+  "home/zk2tna.v2.enc.json": {
+   "builtAt": 1798689371633,
+   "bytes": 11749,
+   "carried": true
+  }
+ }
+}
